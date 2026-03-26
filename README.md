@@ -9,7 +9,7 @@ This project demonstrates how to move beyond running statistical tests and into 
 
 ## 🧠 The FACT Framework
 
-![fact_framework](images/fact_framework.png)
+![FACT Framework](fact_framework.png)
 
 | Step | What It Means |
 |------|--------------|
@@ -37,7 +37,7 @@ The framework is taught at the University of Illinois. This project is my practi
 
 ## 🏥 Scenario 1: Healthcare Management — GeneralCare Hospital
 
-![Scenario 1 Excel Workbook](images/scenario1_healthcare.jpg)
+![Scenario 1 Excel Workbook](scenario1_healthcare.jpg)
 
 ### 🔲 Frame — What is the real question?
 
@@ -102,7 +102,7 @@ A senior analyst says:
 
 ## 💼 Scenario 2: Business HR Management — Employee Productivity
 
-![Scenario 2 Excel Workbook](images/scenario2_hr.jpg)
+![Scenario 2 Excel Workbook](scenario2_hr.jpg)
 
 ### 🔲 Frame — What is the real question?
 
@@ -194,16 +194,10 @@ Numbers do not speak for themselves. The analyst does.
 
 - Microsoft Excel — hypothesis testing calculations and visualisation
 - Z-distribution tables — critical value identification
-- University of Illinois FACT Framework — analytical structure
+
 
 ---
 
 ## 👤 About
 
 I am a data analyst in training based in **Kenya 🇰🇪**, documenting my learning journey in applied statistics, R, and data storytelling.
-
-Connect with me on [LinkedIn](#) | Follow this repo for more applied statistics projects.
-
----
-
-*Part of my Unit 3 Assignment — Statistical Problem Resolution and Hypothesis Testing*
