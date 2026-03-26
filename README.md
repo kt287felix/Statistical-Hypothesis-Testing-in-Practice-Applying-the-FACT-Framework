@@ -9,7 +9,7 @@ This project demonstrates how to move beyond running statistical tests and into 
 
 ## 🧠 The FACT Framework
 
-![FACT Framework](images/fact_framework.png)
+![fact_framework](images/fact_framework.png)
 
 | Step | What It Means |
 |------|--------------|
